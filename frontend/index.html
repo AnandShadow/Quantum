@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hybrid-Quantum-Classical Neural Networks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Assistive Healthcare Analytics</h1>
+        
+        <form id="health-form">
+            <div class="form-group">
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age" required min="1" max="120" placeholder="e.g., 45">
+            </div>
+            <div class="form-group">
+                <label for="bp">Blood Pressure (Systolic)</label>
+                <input type="number" id="bp" name="bp" required min="50" max="250" placeholder="e.g., 120">
+            </div>
+            <div class="form-group">
+                <label for="chol">Cholesterol (mg/dL)</label>
+                <input type="number" id="chol" name="chol" required min="100" max="400" placeholder="e.g., 200">
+            </div>
+            <button type="submit">Run Quantum Assessment</button>
+        </form>
+
+        <div id="spinner" class="spinner"></div>
+
+        <div id="result-container">
+            <h2 id="risk-text"></h2>
+            <img id="chart-image" alt="Risk Assessment Chart" />
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

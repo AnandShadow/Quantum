@@ -1,0 +1,12 @@
+{
+  "name": "hybrid-quantum-classical-backend",
+  "version": "1.0.0",
+  "description": "Backend for Hybrid-Quantum-Classical Neural Networks for Assistive Healthcare Analytics",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0"
+  }
+}
